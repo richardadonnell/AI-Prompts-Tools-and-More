@@ -39,6 +39,7 @@ This section includes links to homepages of some popular AI models and framework
 - [Google Bard](https://bard.google.com/) - A tool for creating poetry with the help of machine learning.
 - [Microsoft Bing AI](https://www.bing.com/new) - A search engine powered by Microsoft's AI technologies.
 - [Microsoft Designer](https://designer.microsoft.com/) - A tool for creating user interfaces with Microsoft's design language.
+- [Seele AI](https://www.seeles.ai/) - Turn a game prompt into a playable project and use follow-up prompts to adjust the rules and controls.
 
 ## Prompt Tools / Generators
 
